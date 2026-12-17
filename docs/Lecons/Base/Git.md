@@ -56,6 +56,10 @@ GitHub est une plateforme de développement collaboratif qui utilise Git pour le
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/y-an0v208A0?si=g_-2CqEY3ZNkbDD0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+<br>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0IkPdwGrpCc?si=6Nr1GrF9wuZH_3Ly" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## Outils pratiques pour utiliser Git
 
 - [Git comet](https://gitcomet.dev/){target="_blank"}: Un outil en ligne de commande pour effectuer des commits Git avec des messages plus conviviaux et interactifs.

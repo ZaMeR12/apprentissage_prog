@@ -58,3 +58,16 @@ Le patron DRY (Don't Repeat Yourself) est un principe de programmation qui encou
 L'importance de la flexibilité et de l'extensibilité du code réside dans la capacité à s'adapter aux changements futurs et à intégrer de nouvelles fonctionnalités sans compromettre la stabilité et la maintenabilité du système existant. Un code flexible et extensible permet aux développeurs de répondre rapidement aux besoins changeants des utilisateurs, d'ajouter de nouvelles fonctionnalités, de corriger des bugs et d'améliorer les performances sans avoir à réécrire complètement le code existant.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/vsQya8Ai1jw?si=gMUEBM9uFd4I4ktF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<br>
+
+![](../../assets/wtfMeter.jpg){width="350" height="350}
+
+## S'assurer que le code fait ce qu'il est censé faire
+
+Même si cela peut sembler évident, il est crucial de s'assurer que le code fait ce qu'il est censé faire.
+On ne peut pas simplement dire que le code fonctionne si le code le fait de manière inadéquate ou incorrecte.
+
+Voici un meme qui montre l'importance de s'assurer que le code fait ce qu'il est censé faire :
+
+![](../../assets/memePigeon.jpg){width="350" height="350"}
