@@ -10,7 +10,7 @@ Les structures de contrôles permettent d'établir la logique du code.
     Les exemple sont volontairement montrer en C# seulement pour simplifier l'idée du fonctionnement logique
     de base d'un programme.
 
-!!! note "Recommendation"
+!!! note "Recommandation"
 
     Il est recommander de comprendre et lire les [oppérateurs logique](./Opperateurs.md) avant de lire cette leçon.
 
@@ -28,7 +28,7 @@ Le **if** permet de dire sur un premier niveau si telle(s) condition(s) est vali
 
     ``` cs
     class Program {
-        static void EstPair(int nombre): bool {
+        static bool EstPair(int nombre) {
             if (nombre % 2 == 0){
                 return true;
             }
@@ -164,4 +164,51 @@ Le **return** permet d'envoyer la réponse qu'attends une méthode/fonction et a
     ``` cs
         int age = 15;
         Console.WriteLine($"J'ai {age} ans!");
+    ```
+
+### Guard Clauses Pattern (clauses de garde)
+
+Ce patron qui est adapté pour les développeur plus avancés. Il permet de terminer les méthodes/fonctions le plus tôt possible si les conditions de validation sont invalide.
+Cela permet de rendre le code plus facilement lisible.
+
+!!! example "Sans clauses de garde"
+
+    ``` cs
+        class Usager {
+            bool estActif;
+            bool estAdmin;
+        }
+
+
+        class Program {
+            static void ModifierFormulaire(Usager utilisateur) {
+                if (utilisateur){
+                    if (utilisateur.estActif){
+                        if (utilisateur.estAdmin){
+                            // Traitement
+                        }
+                    }
+                }
+            }
+        }
+    ```
+
+!!! example "Avec clauses de garde"
+
+    ``` cs
+            class Usager {
+                bool estActif;
+                bool estAdmin;
+            }
+
+
+            class Program {
+                static void ModifierFormulaire(Usager utilisateur) {
+                    if (!utilisateur) return;
+                    if (!utilisateur.estActif) return;
+                    if (!utilisateur.estAdmin) return;
+
+                    // Traitement
+                }
+            }
     ```
