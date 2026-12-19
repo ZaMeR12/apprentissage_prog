@@ -12,7 +12,7 @@ edit_uri = "edit/main/docs/"
 
 
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
@@ -61,21 +61,23 @@ code = "Jetbrains Mono"
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
 toggle.icon = "lucide/sun-moon"
-palette.primary = "purple"
-palette.accent = "teal"
+primary = "purple"
+accent = "cyan"
 toggle.name = "Mode Jour"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
-palette.primary = "purple"
-palette.accent = "teal"
+primary = "purple"
+accent = "cyan"
 toggle.icon = "lucide/sun"
 toggle.name = "Mode Nuit"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
+primary = "purple"
+accent = "cyan"
 toggle.icon = "lucide/moon"
 toggle.name = "Changer préférences"
 

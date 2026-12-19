@@ -1,5 +1,7 @@
 ---
 icon: "lucide/file-box"
+hide:
+ - toc
 ---
 
 # OOP

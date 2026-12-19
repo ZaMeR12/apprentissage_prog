@@ -14,29 +14,31 @@ Voici les différents types de variables.
 
 Le string est un type de variable qui permet de stocker du texte. Il est généralement entouré de guillemets ou d'apostrophes.
 
-=== "TypeScript"
+??? example
 
-    ``` ts
-    const nom: string = "Bob avec cheveux";
-    ```
+    === "TypeScript"
 
-=== "Python"
+        ``` ts
+        const nom: string = "Bob avec cheveux";
+        ```
 
-    ``` py
-    nom:str = "Bob avec cheveux"
-    ```
+    === "Python"
 
-=== "C#"
+        ``` py
+        nom:str = "Bob avec cheveux"
+        ```
 
-    ``` cs
-    string nom = "Bob avec cheveux";
-    ```
+    === "C#"
 
-=== "Java"
+        ``` cs
+        string nom = "Bob avec cheveux";
+        ```
 
-    ``` java
-    String nom = "Bob avec cheveux";
-    ```
+    === "Java"
+
+        ``` java
+        String nom = "Bob avec cheveux";
+        ```
 
 ### Number
 
@@ -46,80 +48,88 @@ TypeScript:
 
 > Dans le cas de typecript, le variable number est déclarée avec le mot clé `number` et il est tout autant des entiers que des nombres à virgule flottante.
 
-``` ts
-const age: number = 30;
-```
+??? example
+
+    ``` ts
+    const age: number = 30;
+    ```
 
 #### Entier
 
-=== "Python"
+??? example
 
-    ``` py
-    age:int = 30
-    ```
+    === "Python"
 
-=== "C#"
+        ``` py
+        age:int = 30
+        ```
 
-    ``` cs
-    int age = 30;
-    ```
+    === "C#"
 
-=== "Java"
+        ``` cs
+        int age = 30;
+        ```
 
-    ``` java
-    int age = 30;
-    ``` 
+    === "Java"
+
+        ``` java
+        int age = 30;
+        ``` 
 
 #### Décimaux
 
-=== "Python"
+??? example
 
-    ``` py
-    age:float = 30.5
-    distanceKm:double = 75.25
-    ```
+    === "Python"
 
-=== "C#"
+        ``` py
+        age:float = 30.5
+        distanceKm:double = 75.25
+        ```
 
-    ``` cs
-    float age = 30.5f;
-    double distanceKm = 75.25;
-    ```
+    === "C#"
 
-=== "Java"
+        ``` cs
+        float age = 30.5f;
+        double distanceKm = 75.25;
+        ```
 
-    ``` java
-    float age = 30.5f;
-    double distanceKm = 75.25;
-    ```
+    === "Java"
+
+        ``` java
+        float age = 30.5f;
+        double distanceKm = 75.25;
+        ```
 
 ### Boolean
 
 Le boolean est un type de variable qui permet de stocker une valeur vraie ou fausse. Il est généralement utilisé pour les conditions et les boucles.
 
-=== "TypeScript"
+??? example
 
-    ``` ts
-    const estVrai: boolean = true;
-    ```
+    === "TypeScript"
 
-=== "Python"
+        ``` ts
+        const estVrai: boolean = true;
+        ```
 
-    ``` py
-    est_vrai:bool = True
-    ```
+    === "Python"
 
-=== "C#"
+        ``` py
+        est_vrai:bool = True
+        ```
 
-    ``` cs
-    bool estVrai = true;
-    ```
+    === "C#"
 
-=== "Java"
+        ``` cs
+        bool estVrai = true;
+        ```
 
-    ``` java  
-    boolean estVrai = true;
-    ```
+    === "Java"
+
+        ``` java  
+        boolean estVrai = true;
+        ```
 
 ### Tableau (Array)
 
@@ -129,115 +139,129 @@ Les tableaux sont des variables qui permettent de stocker plusieurs valeurs dans
 
     Les tableaux sont différents selon le langage de programmation. La nomenclature est variable selon le langage utilisé. Il est important de bien comprendre comment les tableaux fonctionnent dans le langage que vous utilisez.
 
-=== "TypeScript"
+!!! note
 
-    ``` ts
-    const fruits: string[] = ["pomme", "banane", "orange"];
-    ```
+    Les tableaux dans la majorité des langage de programmation la première position des éléments à l'intérieur du tableau est de valeur **0**.
 
-=== "Python"
+??? example
 
-    ``` py
-    fruits:list[str] = ["pomme", "banane", "orange"]
-    ```
+    Position des éléments selon les exemples.
 
-=== "C#"
+    > - 0: pomme
+    > - 1: banane
+    > - 2: orange
 
-    ``` cs
-    string[] fruits = new string[] { "pomme", "banane", "orange" };
-    ```
+    === "TypeScript"
 
-=== "Java"
+        ``` ts
+        const fruits: string[] = ["pomme", "banane", "orange"];
+        ```
 
-    ``` java
-    String[] fruits = new String[] { "pomme", "banane", "orange" };
-    ```
+    === "Python"
+
+        ``` py
+        fruits:list[str] = ["pomme", "banane", "orange"]
+        ```
+
+    === "C#"
+
+        ``` cs
+        string[] fruits = new string[] { "pomme", "banane", "orange" };
+        ```
+
+    === "Java"
+
+        ``` java
+        String[] fruits = new String[] { "pomme", "banane", "orange" };
+        ```
 
 ### Objet (Class)
 
 Les objets sont des variables qui permettent de stocker plusieurs valeurs dans une seule variable. Chaque valeur est accessible par son nom. Il est généralement utilisé pour représenter des entités du monde réel ou des concepts abstraits.
 Cela passe par la création d'une classe qui est un modèle pour créer des objets. Les objets sont des instances de classes.
 
-=== "TypeScript"
+??? example
 
-    ``` ts
-    type Personne {
-        nom: string;
-        age: number;
-    }
+    === "TypeScript"
 
-    const personne1 : Personne = {
-        nom: "Bob",
-        age: 30
-    };
-    ```
-
-=== "Python"
-
-    ``` py
-    class Personne:
-        def __init__(self, nom: str, age: int):
-            self.nom = nom
-            self.age = age
-
-    personne1 = Personne("Bob", 30)
-    ```
-
-=== "C#"
-
-    ``` cs
-    class Personne {
-        public string Nom { get; set; }
-        public int Age { get; set; }
-
-        public Personne(string nom, int age) {
-            Nom = nom;
-            Age = age;
-        }
-    }
-    Personne personne1 = new Personne("Bob", 30);
-    ```
-
-=== "Java"
-
-    ``` java
-    class Personne {
-        private String nom;
-        private int age;
-
-        public Personne(String nom, int age) {
-            this.nom = nom;
-            this.age = age;
+        ``` ts
+        type Personne {
+            nom: string;
+            age: number;
         }
 
-        public String getNom() {
-            return nom;
-        }
+        const personne1 : Personne = {
+            nom: "Bob",
+            age: 30
+        };
+        ```
 
-        public int getAge() {
-            return age;
+    === "Python"
+
+        ``` py
+        class Personne:
+            def __init__(self, nom: str, age: int):
+                self.nom = nom
+                self.age = age
+
+        personne1 = Personne("Bob", 30)
+        ```
+
+    === "C#"
+
+        ``` cs
+        class Personne {
+            public string Nom { get; set; }
+            public int Age { get; set; }
+
+            public Personne(string nom, int age) {
+                Nom = nom;
+                Age = age;
+            }
         }
-    }
-    Personne personne1 = new Personne("Bob", 30);
-    ```
+        Personne personne1 = new Personne("Bob", 30);
+        ```
+
+    === "Java"
+
+        ``` java
+        class Personne {
+            private String nom;
+            private int age;
+
+            public Personne(String nom, int age) {
+                this.nom = nom;
+                this.age = age;
+            }
+
+            public String getNom() {
+                return nom;
+            }
+
+            public int getAge() {
+                return age;
+            }
+        }
+        Personne personne1 = new Personne("Bob", 30);
+        ```
 
 ## Nommage des variables
 
 Le nommage des variables est important pour la lisibilité et la maintenabilité du code. Il est recommandé d'utiliser des noms explicites et significatifs qui reflètent le contenu ou la fonction de la variable.
 
-Bon exemple:
+!!! example "Bon exemple:"
 
-``` ts
-const nom: string = "Bob";
-const age: number = 30;
-```
+    ``` ts
+    const nom: string = "Bob";
+    const age: number = 30;
+    ```
 
-Mauvais exemple:
+!!! example "Mauvais exemple:"
 
-``` ts
-const n: string = "Bob";
-const a: number = 30;
-```
+    ``` ts
+    const n: string = "Bob";
+    const a: number = 30;
+    ```
 
 ## Vidéos instructives
 
